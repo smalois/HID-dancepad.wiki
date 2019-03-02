@@ -1,0 +1,81 @@
+## Notes
+There are a wide selection of FSR shapes and sizes. FSRs are very good at
+detecting small changes in force, so it's not out of the question to use a
+single FSR on each panel. The arrangement described below takes a bit more
+work than simple single-sensor solutions, but is much less expensive and
+potentially more accurate.
+
+## Materials:
+- [Long 24in FSR](https://www.adafruit.com/product/1071)
+- [FSR crimp connectors (1-88997-2)](https://www.mouser.com/ProductDetail/TE-Connectivity-AMP/1-88997-2?qs=sGAEpiMZZMvlX3nhDDO4AJzgfnqEp6sIGxq6FOQj0lE%3D)
+- Ethernet wire (stripped + separated) 
+- Solder
+
+## Procedure
+
+The idea is to cut down the 24-in connector into a bunch of smaller sensors,
+then crimp on new connectors to each piece. Individual sensors can be
+comfortably cut to 1in pieces. Any smaller and you run the risk of not getting
+the complete force range that the sensor is capable of.
+
+The order of the procedure below is important, don't try to solder directly to
+the FSRs. It's also possible to buy solderless connectors, although I haven't
+tested them.
+
+**1) Decide how many sensors you want.**
+- It's recommended to use 4 sensors for each panel, although the inner-most
+  sensors will be the most important for most players. I used corner-mounted
+  sensors because small sensors seem to be best utilized in corners.
+- If you want 4 sensors in a 4 panel configuration, you'll need 16 sensors. A
+  single 24in strip is more than enough for 16 sensors. For 5-panel, 20
+  sensors at 1.2in each should also be okay, but any more than 5 panels will
+  probably require another 24-in strip.
+- I used two 24in sensors for a 9-panel configuration. I ended up with 36 1.3in
+  sensors. (Only about $1/sensor!).
+
+**2) Cut sensors.**
+- Cut a small practice piece from the 24in strip (about 1in). 
+- If you're cutting 16 sensors, it's easiest to repeatedly cut the big piece in halves
+  until you have 16 sensors. Otherwise, just measure out pieces before you cut.
+  Using ordinary scissors works just fine.
+
+**3) Splice off the end of your sensor.**
+- There are 3 separable layers to the FSR. The top-most substrate, the
+  conducting substrate, and the adhesive cover paper. Our goal is to separate
+  the top-most substrate from the lower conducting substrate.
+- Insert a wedge or blade into the center of the sensor, between the upper and
+  lower substrate. There's adhesive holding the two layers together, but only
+  along the left and right side. 
+- Cut through the adhesive on the left and right side. Only separate the layers
+  for the first quarter-inch or so. It's a soft adhesive that does NOT require
+  heat to separate. Fold up the 2 back layers.
+- Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
+
+**4) Solder wires to your crimp connectors.**
+- Do NOT attempt to solder on the sensors or to anything directly connected to
+  the sensor. This will melt the substrate and very likely make them unusable.  
+- Attach a little bit of solder to each crimp, and the accompanying wires
+  separately.
+- You should be able to hold the wire to the crimp connector and apply heat,
+  fusing the two using the solder that's already on the wire and the connector.
+  This is a fairly low-risk soldering project and should be do-able even by
+  beginners. The only hard part is that the crimps are small. This is made
+  easier by leaving the crimps attached to each other in a big strip and
+  separating them after soldering is done.
+
+**5) Push through crimp connectors.**
+- With the sensor face down, and the conducting material exposed, push the
+  pointy teeth of the crimp connector through the last layer of the FSR. It's
+  easiest to get this started on a soft scrap wood.
+- Make sure the teeth are pushed through as far as possible.
+
+**6) Bend over the teeth of the crimp connector, locking it into place.**
+- Start by just bending all four teeth in towards the center. The points should
+  roughly align in the center.
+- Push a dull wedge along the center, where all the points of the teeth are
+  aligned. This should bend them down uniformly.
+- Do one last push directly down on every individual tooth. Put pressure on the
+  bend generated in the previous step. This should bend the tips of each tooth
+  back down into the substrate.
+
+
