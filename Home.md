@@ -29,6 +29,6 @@ There should be enough details to recreate this design with little to no outside
 - Cheap normally-open push button. (For taring the panels).
 
 ## External Resources
-- [Internet archive of Rhythem Arcade Wiki](https://web.archive.org/web/20160421201332/http://rhythmarcade.com/wiki)
+- [Internet archive of Rhythm Arcade Wiki](https://web.archive.org/web/20160421201332/http://rhythmarcade.com/wiki)
 - [Hackmycab](http://www.hackmycab.com/)
 - [Adafruit FSR learn page](https://learn.adafruit.com/force-sensitive-resistor-fsr/using-an-fsr)
