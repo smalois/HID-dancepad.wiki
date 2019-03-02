@@ -4,6 +4,8 @@ This wiki describes a homemade dancepad design. It can be applied to any
 panel arrangement: 4, 5, 9 panel, or beyond. This tutorial roughly focuses on 9
 panel though.
 
+There should be enough details to recreate this design with little to no outside knowledge, but there are some preferential details omitted.
+
 ## Materials:
 **Sensors:**
 - [Long 24in FSR](https://www.adafruit.com/product/1071)
