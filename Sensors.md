@@ -55,6 +55,8 @@ tested them.
   heat to separate. Fold up the 2 back layers.
 - Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
 
+![splice](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/IMG_20190306_185931.jpg)
+
 **4) Solder wires to your crimp connectors.**
 - Do NOT attempt to solder on the sensors or to anything directly connected to
   the sensor. This will melt the substrate and very likely make them unusable.  
@@ -66,6 +68,8 @@ tested them.
   beginners. The only hard part is that the crimps are small. This is made
   easier by leaving the crimps attached to each other in a big strip and
   separating them after soldering is done.
+
+![wires](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/IMG_20190306_191558.jpg)
 
 **5) Push through crimp connectors.**
 - With the sensor face down, and the conducting material exposed, push the
