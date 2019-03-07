@@ -18,6 +18,8 @@ then crimp on new connectors to each piece. Individual sensors can be
 comfortably cut to 1in pieces. Any smaller and you run the risk of not getting
 the complete force range that the sensor is capable of.
 
+![FSR Arrangement](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/FSR_arrangement.png)
+
 The order of the procedure below is important, don't try to solder directly to
 the FSRs. It's also possible to buy solderless connectors, although I haven't
 tested them.
@@ -38,6 +40,8 @@ tested them.
 - If you're cutting 16 sensors, it's easiest to repeatedly cut the big piece in halves
   until you have 16 sensors. Otherwise, just measure out pieces before you cut.
   Using ordinary scissors works just fine.
+
+
 
 **3) Splice off the end of your sensor.**
 - There are 3 separable layers to the FSR. The top-most substrate, the
