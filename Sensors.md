@@ -35,27 +35,28 @@ tested them.
 - I used two 24in sensors for a 9-panel configuration. I ended up with 36 1.3in
   sensors. (Only about $1/sensor!).
 
+![splice](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x4Sensor.jpg)
+
 **2) Cut sensors.**
-- Cut a small practice piece from the 24in strip (about 1in). 
+- (1) Cut a small practice piece from the 24in strip (about 1in). 
 - If you're cutting 16 sensors, it's easiest to repeatedly cut the big piece in halves
   until you have 16 sensors. Otherwise, just measure out pieces before you cut.
   Using ordinary scissors works just fine.
-
-
 
 **3) Splice off the end of your sensor.**
 - There are 3 separable layers to the FSR. The top-most substrate, the
   conducting substrate, and the adhesive cover paper. Our goal is to separate
   the top-most substrate from the lower conducting substrate.
-- Insert a wedge or blade into the center of the sensor, between the upper and
+- (2) Insert a wedge or blade into the center of the sensor, between the upper and
   lower substrate. There's adhesive holding the two layers together, but only
   along the left and right side. 
 - Cut through the adhesive on the left and right side. Only separate the layers
   for the first quarter-inch or so. It's a soft adhesive that does NOT require
   heat to separate. Fold up the 2 back layers.
-- Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
+- (3) Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
+- (4) There should be enough space for the crimp connector teeth to make full contact.
 
-![splice](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x4Sensor.jpg)
+![solder](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x2solder.jpg)
 
 **4) Solder wires to your crimp connectors.**
 - Do NOT attempt to solder on the sensors or to anything directly connected to
@@ -85,5 +86,3 @@ tested them.
 - Do one last push directly down on every individual tooth. Put pressure on the
   bend generated in the previous step. This should bend the tips of each tooth
   back down into the substrate.
-
-
