@@ -56,7 +56,7 @@ tested them.
 - (3) Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
 - (4) There should be enough space for the crimp connector teeth to make full contact.
 
-![solder](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x2solder.jpg)
+![solder](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x2Solder.jpg)
 
 **4) Solder wires to your crimp connectors.**
 - Do NOT attempt to solder on the sensors or to anything directly connected to
