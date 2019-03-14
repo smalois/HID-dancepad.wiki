@@ -69,7 +69,7 @@ tested them.
   easier by leaving the crimps attached to each other in a big strip and
   separating them after soldering is done.
 
-![wires](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/IMG_20190306_191558.jpg)
+![wires](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/2x4Crimp.jpg)
 
 **5) Push through crimp connectors.**
 - With the sensor face down, and the conducting material exposed, push the
