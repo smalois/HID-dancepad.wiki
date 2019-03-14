@@ -55,7 +55,7 @@ tested them.
   heat to separate. Fold up the 2 back layers.
 - Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
 
-![splice](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/IMG_20190306_185931.jpg)
+![splice](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x4Sensor.jpg)
 
 **4) Solder wires to your crimp connectors.**
 - Do NOT attempt to solder on the sensors or to anything directly connected to
