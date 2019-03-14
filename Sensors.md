@@ -71,18 +71,19 @@ tested them.
   separating them after soldering is done.
 
 ![wires](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/2x4Crimp.jpg)
+(Note that images 1-6 should actually have wires connected to the crimps at this point. Images 7 and 8 show the correct final result of one sensor and one panel, respectively.)
 
 **5) Push through crimp connectors.**
-- With the sensor face down, and the conducting material exposed, push the
+- (2-3) With the sensor face down, and the conducting material exposed, push the
   pointy teeth of the crimp connector through the last layer of the FSR. It's
   easiest to get this started on a soft scrap wood.
-- Make sure the teeth are pushed through as far as possible.
+- (4) Make sure the teeth are pushed through as far as possible.
 
 **6) Bend over the teeth of the crimp connector, locking it into place.**
-- Start by just bending all four teeth in towards the center. The points should
+- (5) Start by just bending all four teeth in towards the center. The points should
   roughly align in the center.
-- Push a dull wedge along the center, where all the points of the teeth are
+- (6) Push a dull wedge along the center, where all the points of the teeth are
   aligned. This should bend them down uniformly.
 - Do one last push directly down on every individual tooth. Put pressure on the
   bend generated in the previous step. This should bend the tips of each tooth
-  back down into the substrate.
+  back down into the substrate. (7) 
