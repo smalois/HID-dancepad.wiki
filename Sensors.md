@@ -38,23 +38,23 @@ tested them.
 ![splice](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x4Sensor.jpg)
 
 **2) Cut sensors.**
-- (1) Cut a small practice piece from the 24in strip (about 1in). 
+- (1) Cut a properly sized sensor from the 24in strip (about 1in). Using ordinary scissors works just fine. (It may be a good idea to cut a practice piece first).
 - If you're cutting 16 sensors, it's easiest to repeatedly cut the big piece in halves
   until you have 16 sensors. Otherwise, just measure out pieces before you cut.
-  Using ordinary scissors works just fine.
 
 **3) Splice off the end of your sensor.**
 - There are 3 separable layers to the FSR. The top-most substrate, the
   conducting substrate, and the adhesive cover paper. Our goal is to separate
   the top-most substrate from the lower conducting substrate.
-- (2) Insert a wedge or blade into the center of the sensor, between the upper and
+- Insert a wedge or blade into the center of the sensor, between the upper and
   lower substrate. There's adhesive holding the two layers together, but only
   along the left and right side. 
-- Cut through the adhesive on the left and right side. Only separate the layers
+- (2) Cut through the adhesive on the left and right side. Only separate the layers
   for the first quarter-inch or so. It's a soft adhesive that does NOT require
   heat to separate. Fold up the 2 back layers.
 - (3) Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
 - (4) There should be enough space for the crimp connector teeth to make full contact.
+- Set your sensor aside.
 
 ![solder](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x2Solder.jpg)
 
@@ -71,7 +71,7 @@ tested them.
   separating them after soldering is done.
 
 ![wires](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/2x4Crimp.jpg)
-(Note that images 1-6 should actually have wires connected to the crimps at this point. Images 7 and 8 show the correct final result of one sensor and one panel, respectively.)
+(Note that images 1-6 should actually have wires connected to the crimps at this point (as "illustrated"). Images 7 and 8 show the correct final result of one sensor and one panel, respectively.)
 
 **5) Push through crimp connectors.**
 - (2-3) With the sensor face down, and the conducting material exposed, push the
