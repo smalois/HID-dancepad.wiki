@@ -1,4 +1,3 @@
-## Notes
 There are a wide selection of FSR shapes and sizes. FSRs are very good at
 detecting small changes in force, so it's not out of the question to use a
 single FSR on each panel. The arrangement described below takes a bit more
