@@ -1,4 +1,4 @@
-![Pad](https://github.com/smalois/HID-dancepad/blob/master/3D/screenshots/full.PNG)
+![Pad](https://github.com/smalois/HID-dancepad/blob/master/images/model/full.PNG)
 
 # FSR Dancepad
 
