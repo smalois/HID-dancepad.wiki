@@ -1,6 +1,6 @@
 ![Pad](https://github.com/smalois/HID-dancepad/blob/master/3D/screenshots/full.PNG)
 
-# FSR Dancepad Example
+# FSR Dancepad
 
 This wiki describes a homemade dancepad design. It can be applied to any
 panel arrangement: 4, 5, 9 panel, or beyond. This tutorial roughly focuses on 9
