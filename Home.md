@@ -1,3 +1,5 @@
+![Pad](https://github.com/smalois/HID-dancepad/blob/master/3D/screenshots/full.PNG)
+
 # FSR Dancepad Example
 
 This wiki describes a homemade dancepad design. It can be applied to any
