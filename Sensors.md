@@ -67,7 +67,7 @@ tested them.
   This is a fairly low-risk soldering project and should be do-able even by
   beginners. The only hard part is that the crimps are small. This is made
   easier by leaving the crimps attached to each other in a big strip and
-  separating them after soldering is done.
+  separating them after soldering is done. (as shown on the left side of the image above)
 
 ![wires](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/2x4Crimp.jpg)
 (Note that images 1-6 should actually have wires connected to the crimps at this point (as "illustrated"). Images 7 and 8 show the correct final result of one sensor and one panel, respectively.)
@@ -86,3 +86,5 @@ tested them.
 - Do one last push directly down on every individual tooth. Put pressure on the
   bend generated in the previous step. This should bend the tips of each tooth
   back down into the substrate. (7) 
+
+Crimping without a crimping tool won't always make nice looking crimps, but it should work just fine as long as there's reasonable contact.
