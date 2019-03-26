@@ -15,6 +15,8 @@
 
 Note: I have very little woodworking background so it's hard for me to be a deciding voice on how to properly assemble the pieces shown below. Hopefully the measurements are enough for a reasonable person to fill in the blanks on how to assemble the pieces together.
 
+See [mounting panels to frame](https://github.com/smalois/HID-dancepad/wiki/Mounting-Panels-to-Frame) for more details on how to attach the panels to the frame.
+
 ![overview](https://github.com/smalois/HID-dancepad/blob/master/images/model/overview.PNG)
 
 ### Base
