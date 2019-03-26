@@ -13,6 +13,8 @@
 
 ## Procedure
 
+Note: I have very little woodworking background so it's hard for me to be a deciding voice on how to properly assemble the pieces shown below. Hopefully the measurements are enough for a reasonable person to fill in the blanks on how to assemble the pieces together.
+
 ![overview](https://github.com/smalois/HID-dancepad/blob/master/images/model/overview.PNG)
 
 ### Base
