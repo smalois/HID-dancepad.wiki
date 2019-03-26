@@ -6,7 +6,9 @@ This wiki describes a homemade dancepad design. It can be applied to any
 panel arrangement: 4, 5, 9 panel, or beyond. This tutorial roughly focuses on 9
 panel though.
 
-The goal of this design is enabling high level play (ITG 18+) with a full (non-miniturized) footprint, for as little cost as possible. This design also doesn't require a woodshop full of tools. You can get away with simple hand tools if you're willing to work a little bit harder. I would recommend at least a hand saw, hand plane, power drill, scoring tool (for cutting lexan panels), and some good measuring tools/squares.
+The goal of this design is enabling high level play (ITG 18+) with a full (non-miniturized) footprint, for as little cost as possible. 
+
+This design also doesn't require a woodshop full of tools. You can get away with simple hand tools if you're willing to work a little bit harder. I would recommend at least a hand saw, hand plane, power drill, scoring tool (for cutting lexan panels), and some good measuring tools/squares.
 
 There should be enough details to recreate this design with little to no outside knowledge, but there are some preferential details omitted.
 
