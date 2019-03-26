@@ -48,7 +48,7 @@ If you're willing to spend more, you can just do a single thick layer of plastic
 ![lexan](https://github.com/smalois/HID-dancepad/blob/master/images/model/panel3.PNG)
 
 ### Bar
-As far as I know, ITG arcade bars are 38" from platform surface to top of bar. I was able to find 1" structural pipe pre-cut to 36" and 19" at my local hardware store. When assembled with 90degree elbows and the flanges at the base, it's almost exactly 38" tall.
+As far as I know, ITG arcade bars are 38" from platform surface to top of bar. I was able to find 1" structural pipe pre-cut to 36" and 19" at my local hardware store. When assembled with 90 degree elbows and the flanges at the base, it's almost exactly 38" tall.
 
 Since 1" pipe is relatively thin and the elbow-pieces aren't flush to the pipe, I typically use a couple of towels to make the bar more comfortable. A pair of matching flanges are used to mount the bar to the base. These materials should be available at most hardware stores.
 
