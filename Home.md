@@ -6,6 +6,8 @@ This wiki describes a homemade dancepad design. It can be applied to any
 panel arrangement: 4, 5, 9 panel, or beyond. This tutorial roughly focuses on 9
 panel though.
 
+The goal of this design is enabling high level play (ITG 18+) with a full (non-miniturized) footprint, for as little cost as possible. This design also doesn't require a woodshop full of tools. You can get away with simple hand tools if you're willing to work a little bit harder. I would recommend at least a hand saw, hand plane, power drill, scoring tool (for cutting lexan panels), and some good measuring tools/squares.
+
 There should be enough details to recreate this design with little to no outside knowledge, but there are some preferential details omitted.
 
 ## Materials:
@@ -16,7 +18,14 @@ There should be enough details to recreate this design with little to no outside
 - Solder
 
 **Frame:**
-- 22ft 2x4, cut to eight 33in boards.
+- 107.375" 2x4 (actual 1.5" x 3.5")
+- 156" 2x2 (actual 1.5" x 1.5")
+- 40.5" by 32.59" rectangle of 1/2" plywood
+
+**Bar:**
+- Two 36" lengths of 1" diameter structural pipe (threaded at both ends)
+- Two 90 degree threaded elbows (1" inner diameter)
+- Two 1" inner diameter threaded flanges
 
 **Panels:**
 - Nine 10.76" squares of 1/4" thick Lexan
