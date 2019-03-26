@@ -31,7 +31,7 @@ To lock the bar in place in the upright position, use two or three window locks 
 ### Frame
 The frame is constructed of mostly 2x4s. Make sure to drill wiring holes before assembling, since it can be difficult to fit a drill in this space after assembly.
 
-After assembling the frame, it is essential to plane the surface down as flat and level as possible. If the panels cannot lay flat on the frame, the sensors will not be triggered uniformly. If you're having trouble with inconsistent responsiveness, it's likely because one corner of the panel is not making good contact with the sensor.
+After assembling the frame, it is essential to plane (or sand) the surface down as flat and level as possible. If the panels cannot lay flat on the frame, the sensors will not be triggered uniformly. If you're having trouble with inconsistent responsiveness, it's likely because one corner of the panel is not making good contact with the sensor.
 
 ![frame1](https://github.com/smalois/HID-dancepad/blob/master/images/model/frame1.PNG)
 ![frame2](https://github.com/smalois/HID-dancepad/blob/master/images/model/frame2.PNG)
