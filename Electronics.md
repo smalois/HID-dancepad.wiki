@@ -2,7 +2,7 @@ This is the circuit used that corresponds to the code as written.
 
 ## Materials
 - FSRs (see [sensors page](https://github.com/smalois/HID-dancepad/wiki/Sensors))
-- 10k resistors (one for each panel, plus one for the push button)
+- 1k resistors (one for each panel, plus one for the push button)
 - 1 push button
 - Teensy 3.2
 - Assorted wires
