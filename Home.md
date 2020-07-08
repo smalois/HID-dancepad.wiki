@@ -37,7 +37,7 @@ There should be enough details to recreate this design with little to no outside
 - [Teensy Board](https://www.pjrc.com/store/teensy32.html)
 - Breadboard or other prototype board.
 - Assortment of jumper cables or solid core wire.
-- 1 resistor for each panel (10k recommended, other resistor values can be specified
+- 1 resistor for each panel (1k recommended, other resistor values can be specified
   per-panel in code).
 - Cheap normally-open push button. (For taring the panels).
 
