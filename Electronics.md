@@ -14,6 +14,8 @@ This board is configured for four panels. More panels can be added by continuing
 
 Each FSR in the image below represents a single panel. In practice, these single FSRs represent an arrangement of FSRs as shown in the [sensors page](https://github.com/smalois/HID-dancepad/wiki/Sensors).
 
+**Important Note:** This slightly outdated image shows 10k resistors instead of the recommended 1k. I've noticed better performance (more discrete values available) from using 1k resistors. The resistor value on the push button doesn't matter-- it's just to prevent a direct short which I've heard is bad.
+
 ![breadboard](https://github.com/smalois/HID-dancepad/blob/master/images/Electronics/dancepad_bb.jpg)
 
 Pictured is a Teensy 3.1. I've only tested with a 3.2, but either should work.
