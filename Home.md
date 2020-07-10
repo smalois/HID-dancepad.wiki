@@ -1,4 +1,7 @@
-![Pad](https://github.com/smalois/HID-dancepad/blob/master/images/model/full.PNG)
+<p float="left">
+  <img src="https://github.com/smalois/HID-dancepad/blob/master/images/model/full.PNG" width="30%" />
+  <img src="https://github.com/smalois/HID-dancepad/blob/master/images/irl/complete.jpg" width="30%" /> 
+</p>
 
 # FSR Dancepad
 
