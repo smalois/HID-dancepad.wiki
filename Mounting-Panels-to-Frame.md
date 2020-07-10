@@ -1,3 +1,7 @@
+<p>
+<img src="https://github.com/smalois/HID-dancepad/blob/master/images/irl/panel_removed.jpg" width="480" />
+</p>
+
 The common solution is to use fixed brackets to hold the panels in place from
 above. This has some limitations:
 - Flush panels are difficult
