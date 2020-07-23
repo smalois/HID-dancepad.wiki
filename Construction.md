@@ -7,13 +7,20 @@
 - 9 10.78" squares of 1/2" plywood
 - 1 40.5" by 32.59" rectangle of 1/2" plywood
 - 9 10.78" squares of 1/4" Lexan
-- 2 36" lengths of 1" diameter structural pipe (threaded at both ends)
-- 2 90 degree threaded elbows (1" inner diameter)
-- 2 1" inner diameter threaded flanges
+- 2 36" lengths of 3/4" structural pipe (threaded at both ends)
+- A 19" length of 3/4" structural pipe (threaded at both ends)
+- 2 90 degree threaded elbows (3/4")
+- 2 3/4" inner diameter threaded flanges
+
+If you want the bar to fold down, you'll also need:
+- 4 low-profile door hinges
+- 2 window latches
+
+You'll also want an assortment of wood screws to assemble the 2x4s and fix the bar flanges.
 
 ## Procedure
 
-Note: I have very little woodworking background so it's hard for me to be a deciding voice on how to properly assemble the pieces shown below. Hopefully the measurements are enough for a reasonable person to fill in the blanks on how to assemble the pieces together.
+Note: I have very little woodworking background so it's hard for me to be a deciding voice on how to properly assemble the pieces shown below. Hopefully the measurements are enough for a reasonable person to fill in the blanks on how to assemble the pieces together. I ended up joining the frame pieces with half-lap joints (they were tedious to cut by hand, and possibly overkill for something that just lays flat on the ground).
 
 See [mounting panels to frame](https://github.com/smalois/HID-dancepad/wiki/Mounting-Panels-to-Frame) for more details on how to attach the panels to the frame.
 
