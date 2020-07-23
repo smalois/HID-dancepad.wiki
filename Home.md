@@ -23,14 +23,15 @@ There should be enough details to recreate this design with little to no outside
 - Solder
 
 **Frame:**
-- 107.375" 2x4 (actual 1.5" x 3.5")
-- 156" 2x2 (actual 1.5" x 1.5")
+- 107.375" 2x4 
+- 156" 2x2
 - 40.5" by 32.59" rectangle of 1/2" plywood
 
 **Bar:**
-- Two 36" lengths of 1" diameter structural pipe (threaded at both ends)
-- Two 90 degree threaded elbows (1" inner diameter)
-- Two 1" inner diameter threaded flanges
+- Two 36" lengths of 3/4" structural pipe (threaded at both ends)
+- One 19" length of 3/4" structural pipe (threaded at both ends)
+- Two 90 degree threaded elbows (3/4")
+- Two 3/4" threaded flanges
 
 **Panels:**
 - Nine 10.76" squares of 1/4" thick Lexan
