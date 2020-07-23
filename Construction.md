@@ -16,7 +16,7 @@ If you want the bar to fold down, you'll also need:
 - 4 low-profile door hinges
 - 2 window latches
 
-You'll also want an assortment of wood screws to assemble the 2x4s and fix the bar flanges.
+You'll also want an assortment of wood screws to assemble the 2x4s and fix the bar flanges in place.
 
 ## Procedure
 
@@ -41,6 +41,10 @@ To lock the bar in place in the upright position, use two or three window locks 
 The frame is constructed of mostly 2x4s. Make sure to drill wiring holes before assembling, since it can be difficult to fit a drill in this space after assembly.
 
 After assembling the frame, it is essential to plane (or sand) the surface down as flat and level as possible. If the panels cannot lay flat on the frame, the sensors will not be triggered uniformly. If you're having trouble with inconsistent responsiveness, it's likely because one corner of the panel is not making good contact with the sensor.
+
+With the frame assembled, I traced where I wanted sensors to go onto the frame, and then cut channels in the frame for the wires/crimps to sit without being squished by the panel. Setting sensors closer to the center cavity will probably lead to a less sensitive final product, but will save some effort cutting channels with a chisel.
+
+I just used electrical tape to keep the sensors in place against the frame. (See [Mounting Panels](https://github.com/smalois/HID-dancepad/wiki/Mounting-Panels-to-Frame)).
 
 ![frame1](https://github.com/smalois/HID-dancepad/blob/master/images/model/frame1.PNG)
 ![frame2](https://github.com/smalois/HID-dancepad/blob/master/images/model/frame2.PNG)
