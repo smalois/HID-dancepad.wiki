@@ -8,7 +8,7 @@ This is the circuit used that corresponds to the code as written.
 - Assorted wires
 
 ## Procedure
-Note that there are some configurable elements here. It is not necessary to use all 10k resistors, just make sure to specify what resistance value each panel uses in the resistors[] structure.
+Note that there are some configurable elements here. It is not necessary to use all 1k resistors, just make sure to specify what resistance value each panel uses in the resistors[] structure.
 
 This board is configured for four panels. More panels can be added by continuing to add FSRs and resistors following the same pattern as the first four, using subsequent analog inputs (A4, A5, A6, ...).
 
