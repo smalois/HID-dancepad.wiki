@@ -48,12 +48,11 @@ tested them.
 - Insert a wedge or blade into the center of the sensor, between the upper and
   lower substrate. There's adhesive holding the two layers together, but only
   along the left and right side. 
-- (2) Cut through the adhesive on the left and right side. Only separate the layers
-  for the first quarter-inch or so. It's a soft adhesive that does NOT require
-  heat to separate. Fold up the 2 back layers.
-- (3) Cut off the back 2 layers. Do NOT cut, score, or fold the top conducting layer.
+- (2) Cut through the adhesive middle layer. Only separate the layers
+  for the first quarter-inch or so. It's a soft adhesive along the edges that does NOT require
+  heat to separate. Fold up the back layer.
+- (3) Cut off the back layers. Do NOT cut, score, or fold the top conducting layer.
 - (4) There should be enough space for the crimp connector teeth to make full contact.
-- Set your sensor aside.
 
 ![solder](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x2Solder.jpg)
 
@@ -85,6 +84,6 @@ tested them.
   aligned. This should bend them down uniformly.
 - Do one last push directly down on every individual tooth. Put pressure on the
   bend generated in the previous step. This should bend the tips of each tooth
-  back down into the substrate. (7) 
+  back down into the top layer. (7) 
 
 Crimping without a crimping tool won't always make nice looking crimps, but it should work just fine as long as there's reasonable contact.
