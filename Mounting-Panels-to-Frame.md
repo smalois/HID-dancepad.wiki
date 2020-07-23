@@ -46,10 +46,10 @@ I got my well nuts by searching on Ebay. I made sure to buy machine screws that 
 - Insert machine screws through the lexan and plywood, into the well nuts inserted in the frame.
 
 ### Adjustments and Modding
-As seen in the picture, I used simple electrical tape to mount the FSRs. They have adhesive if you're okay with having them permanently mounted, but I wanted to be able to make adjustments easily.
+As seen in the picture, I used simple electrical tape to mount the FSRs. FSRs have adhesive backing if you're okay with having them permanently mounted, but I wanted to be able to make adjustments easily.
 
 I used a small chisel to carve out a channel in the frame for the wires and crimps. You can probably just put the FSR closer to the cavity in the center.
 
 FSRs operate best with evenly distributed pressure along their entire surface. I used Scotch Foam Tape mounted to the underside of each panel to provide that even pressure.
 
-NOTE: In the picture, the rubber well nuts that I used protrude from the frame and into each panel. This is strictly because I bought machine screws that were too short.
+NOTE: In the picture, the rubber well nuts that I used protrude from the frame and into each panel. This is strictly because I bought machine screws that were too short. I also used some craft foam to raise some FSRs because my frame was slightly warped.
