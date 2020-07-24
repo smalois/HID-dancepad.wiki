@@ -3,6 +3,8 @@
   <img src="https://github.com/smalois/HID-dancepad/blob/master/images/irl/complete.jpg" width="30%" /> 
 </p>
 
+[Gameplay video](https://www.youtube.com/watch?v=aMF_iIyBY2s&feature=youtu.be)
+
 # FSR Dancepad
 
 This wiki describes a homemade dancepad design. It can be applied to any
