@@ -57,8 +57,7 @@ tested them.
 ![solder](https://github.com/smalois/HID-dancepad/blob/master/images/FSR/1x2Solder.jpg)
 
 **4) Solder wires to your crimp connectors.**
-- Do NOT attempt to solder on the sensors or to anything directly connected to
-  the sensor. This will melt the substrate and very likely make them unusable.  
+- FSR datasheets tend to warn about soldering directly to the FSR because it can melt the substrate and make the sensor unusable. It's best to err on the side of caution and solder wires to the tabs before crimping them into place.
 - Attach a little bit of solder to each crimp, and the accompanying wires
   separately.
 - You should be able to hold the wire to the crimp connector and apply heat,
